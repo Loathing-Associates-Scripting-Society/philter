@@ -26,9 +26,8 @@ function descitem(desc) {
 // eslint-disable-next-line no-unused-vars
 function wikiitem(desc) {
   const popupWindow = window.open(
-    'https://kol.coldfront.net/thekolwiki/index.php/Special:Search?search=' +
-      desc +
-      '&go=Go'
+    'https://wiki.kingdomofloathing.com/Special:Search?search=' +
+      desc
   );
   if (window.focus) {
     popupWindow.focus();
